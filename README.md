@@ -8,8 +8,7 @@ The Sega Dreamcast console is coming to the Analogue Pocket.
 | --- | --- |
 | **Release date** | January 11, 2027 |
 | **Platform** | Analogue Pocket (openFPGA) |
-| **Goal for release** | Fully playable at full speed |
-| **Status** | In development |
+| **Status** | Currently fully playable at full/near speed |
 
 ## Download
 
